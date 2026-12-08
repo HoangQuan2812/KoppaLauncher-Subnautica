@@ -6,7 +6,7 @@ using System.Windows.Controls;
 namespace KoppaSubnautica.Views;
 
 
-// Bug
+// Bug 01
 public partial class MainWindow : Window
 {
     public MainWindow()
